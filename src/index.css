@@ -1,0 +1,40 @@
+@media (max-width:400px) {
+
+  .navbar-brand,.por-header{
+    font-size: 20px;
+  }
+  section{
+    padding-top: 60px;
+  }
+   
+  .about-header h2{
+    font-size: 20px;
+  }
+    .content-about p{
+    font-size: 16px;
+ 
+  }
+  .fotter{
+    font-size: 20px;
+  }
+
+ 
+}
+
+
+ .custom-col {
+  width: 100%;
+}
+
+
+ @media (min-width: 1221px) {
+  .custom-col {
+    width: 50%;
+  }
+}
+
+ @media (min-width: 1400px) {
+  .custom-col {
+    width: 33.33%;
+  }
+}
